@@ -1,16 +1,66 @@
-## Hi there 👋
+# Hi, I'm Arman Abbas 👋
 
-<!--
-**arman-abbas/arman-abbas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI & Software Developer | Student | Technology Enthusiast
 
-Here are some ideas to get you started:
+I'm a student from Karachi, Pakistan, passionate about programming, Artificial Intelligence, Machine Learning, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies and building practical projects that solve real-world problems.
+
+### 👨‍💻 About Me
+
+- 🎓 Pre-Engineering Student
+- 🐍 Learning and working with Python
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 🌐 Exploring Web Development
+- 🔥 Currently learning Firebase
+- ⚡ Interested in Arduino and Electronics
+- 🚀 Always learning and improving my skills
+
+### 🛠️ Technologies & Tools
+
+**Programming Languages**
+- Python
+- JavaScript
+- C++
+
+**AI & Data Science**
+- NumPy
+- Pandas
+- Scikit-learn
+- TensorFlow
+- PyTorch
+
+**Web & Development Tools**
+- HTML
+- CSS
+- Firebase
+- Git & GitHub
+
+**Other Tools**
+- Microsoft Office
+- Arduino IDE
+- PyCharm
+- Jupyter Notebook
+
+### 🚀 Projects & Learning
+
+- **AI Student Assistant** – A voice-based assistant designed to answer students' questions.
+- **Smart Door Alarm** – An Arduino-based security project using an ultrasonic sensor and buzzer.
+- **Real-Time Chat App** – Currently learning Firebase by building a messaging application.
+- **Human Anatomy 3D Lab** – Exploring interactive 3D human anatomy visualization.
+
+### 🎯 My Goals
+
+- Improve my programming skills.
+- Build useful AI and software projects.
+- Develop real-world problem-solving skills.
+- Contribute to open-source projects.
+- Grow as a professional developer.
+
+### 📫 Connect With Me
+
+- GitHub: [@arman-abbas](https://github.com/arman-abbas)
+
+---
+
+⭐ *"Dream big, keep learning, and build something meaningful."*
